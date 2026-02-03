@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# Flashcard
+A Flashcard Application is a simple React-based learning tool used to practice questions and answers in an interactive way. Each flashcard displays a question on the front, and when the user clicks on the card, it reveals the answer.
+>>>>>>> dc61d5dcf6505984edf499f29538e7bb7d280457
